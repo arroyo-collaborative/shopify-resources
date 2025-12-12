@@ -15,8 +15,6 @@
 - [Newsletters](#newsletters)
 - [Podcasts](#podcasts)
 - [Tooling](#tooling)
-- [Tutorials](#tutorials)
-- [Webinars](#webinars)
 
 ## Blogs
 
@@ -74,18 +72,7 @@
 
 - [Shopify API Libraries](https://shopify.dev/apps/tools/api-libraries) - Shopify provides several official libraries for interacting with the Admin API. Members of the Shopify developer community have created similar libraries covering other languages and technology stacks.
 - Theme Development
-    - [Shopify Theme Kit](https://shopify.dev/themes/tools/theme-kit) - Theme Kit is a command line tool for Shopify theme development.
+    - [Shopify CLI for Themes](https://shopify.dev/docs/storefronts/themes/tools/cli) - Shopify CLI is a command-line interface tool that helps you build Shopify apps and themes. It quickly generates Shopify apps, themes, and custom storefronts.
     - [Liquid Cheat Sheet](https://www.shopify.com/partners/shopify-cheat-sheet) - The Shopify cheat sheet is a resource for building Shopify Themes with Liquid.
     - [Shopify Cheat Sheet](http://cheat.markdunkley.com/) - Liquid cheat sheet by UX designer, Shopify alumni Mark Dunkley.
     - [Shopify Theme Inspector](https://github.com/Shopify/shopify-theme-inspector) - Chrome DevTools plugin that visualizes Shopify Liquid render profiling data.
-- Seed Data
-    - [Shopify Product CSVs & Images](https://github.com/shopifypartners/shopify-product-csvs-and-images) - Sample product CSVs and images to seed your development store with product data.
-
-## Tutorials
-
-- [Frequently Used Customizations](https://community.shopify.com/c/Shopify-Design/Theme-Tutorials-Cart-Forms-Variants-and-more/m-p/638735#M160621) - Community tutorials post regarding frequently used customizations including cart, forms, variants and more.
-- [Shopify Developer Training Plan](https://github.com/gil--/Shopify-Developer-Training-Plan) - A thorough checklist of Shopify concepts every developer should know in the order they should learn them by Gil Greenberg.
-
-## Webinars
-
-- [Partner Session Webinars](https://www.shopify.com/partners/webinars) - Free webinars to help you grow as a web design freelancer, agency, or app developer. Get notified as new webinars are released.
