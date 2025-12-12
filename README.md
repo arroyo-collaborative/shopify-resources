@@ -67,11 +67,8 @@
 ## Podcasts
 
 - [The Unofficial Shopify Podcast](https://unofficialshopifypodcast.com/) - Discover new opportunities to grow your store from the world’s most successful Shopify entrepreneurs.
-- [Shopify Masters](https://www.shopify.com/podcasts/shopify-masters) - The Ecommerce marketing podcast for ambitious entrepreneurs.
-- [Resilient Retail](https://resilient.shopify.com/season-two) - Shopify's Resilient Retail series hosted by Shopify team member Kristen LaFrance.
+- [The Shopify Podcast](https://www.shopify.com/blog/topics/podcasts) - Insightful weekly conversations with entrepreneurs and industry experts.
 - [eCommerce Fastlane Podcast](https://ecommercefastlane.com/podcast/) - A resource will help you build and scale lifetime customer loyalty.
-- [The Shopify Solutions Podcast](https://www.shopifysolutionspodcast.com/) - Get concrete examples and recommendations on how to build and grow your eCommerce business.
-- [Wavebreak Podcast](https://www.wavebreakpodcast.com/) - Grow your Shopify store.
     
 ## Tooling
 
