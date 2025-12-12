@@ -49,8 +49,7 @@
 ## Documentation
 
 - [Shopify Help Center](https://help.shopify.com/en) - Search friendly Shopify documentation hub.
-- [Shopify.dev](https://shopify.dev/) - Access powerful APIs to bring ideas to life on the platform that makes commerce better for everyone.
-- [Admin API Reference](https://help.shopify.com/api/reference) - The Admin API lets you build apps and integrations that extend and enhance the Shopify admin.
+- [Shopify Dev Docs](https://shopify.dev/) - Learn how to build an app, or customize your storefront. Whether you're just getting started, deep in the development process, or ready to distribute and monetize your work, Shopify's docs, dev tools and frameworks make building easy and efficient.
 
 ## Languages
 
@@ -58,7 +57,6 @@
     - [Official Liquid Documentation](http://shopify.github.io/liquid/) - Public facing documentation for the Liquid language, which is used by a variety of platforms in addition to Shopify.
     - [Shopify Liquid Code Examples](https://shopify.github.io/liquid-code-examples/) - Build and customize themes with Liquid examples.
 - JavaScript/Typescript
-    - [Shopify Quilt](https://github.com/Shopify/quilt) - A set of packages for JavaScript/TypeScript projects at Shopify.
     - [Shopify API Node](https://github.com/MONEI/Shopify-api-node) - Official Shopify API bindings for Node.js.
     - [Shopify NPM Repository](https://www.npmjs.com/search?q=%40shopify) - All official Shopify packages for development use.
     
