@@ -22,6 +22,7 @@
 - [Ecommerce Partners Marketing Blog](https://www.shopify.com/partners/blog) - A blog about design, development, inspiration and updates to the Shopify Partners Program.
 - ['ello Dave Blog](https://ellodave.dev/) - Mostly Shopify blog by David Warrington.
 - [Nama Studio](https://namastudio.it/en/blogs/blog) - In our blog you will find the lessons learnt while working on Shopify, together with the stories of brave entrepreneurs and some technical guides for developers.
+- [Swavent Guides](https://swavent.com/en/guides) - Practical step-by-step guides on Shopify development, speed, SEO and store setup.
 
 ## Channels
 
