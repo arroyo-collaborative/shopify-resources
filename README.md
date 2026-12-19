@@ -73,6 +73,7 @@
 
 - [Shopify API Libraries](https://shopify.dev/apps/tools/api-libraries) - Shopify provides several official libraries for interacting with the Admin API. Members of the Shopify developer community have created similar libraries covering other languages and technology stacks.
 - Theme Development
+    - [Accessibility Evidence Checklist for Shopify Stores](https://accessibility-evidence.netlify.app/) - Free checklist and dated evidence-log template for Shopify theme accessibility checks; no email required.
     - [AllRatesToday Shopify Guide](https://allratestoday.com/docs/integrations/shopify/) - How to add a currency converter to a product template with a Custom Liquid block, show an estimated local price, and sync fixed market prices through the Admin API.
     - [Shopify CLI for Themes](https://shopify.dev/docs/storefronts/themes/tools/cli) - Shopify CLI is a command-line interface tool that helps you build Shopify apps and themes. It quickly generates Shopify apps, themes, and custom storefronts.
     - [Liquid Cheat Sheet](https://www.shopify.com/partners/shopify-cheat-sheet) - The Shopify cheat sheet is a resource for building Shopify Themes with Liquid.
